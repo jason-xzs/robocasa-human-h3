@@ -1,0 +1,64 @@
+# Credentials and machine-local environments
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv*/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Keep large/downloaded artifacts outside the source repository
+/datasets/
+/models/
+/checkpoints/
+/vendor/
+/inputs/
+/outputs/
+/deliveries/
+/logs/
+/references/
+/scratch/
+/tmp/
+status.json
+
+# Existing experiment history stays locally intact; publish a curated manifest
+# and the qualified recipe only after final acceptance and archive validation.
+config/experiments/
+config/jobs/
+config/batch_*.json
+config/samples.json
+README_*HISTORY_*.md
+
+# Media/model outputs are never implicitly staged with source code
+*.mp4
+*.mov
+*.pt
+*.pth
+*.safetensors
+*.parquet
+*.bin
+*.ckpt
+*.onnx
+*.npz
+*.npy
+*.whl
+*.tar
+*.tar.gz
+*.tar.zst
+*.zip
+*.log
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.egg-info/
+/build/
+/dist/
+
+# Reversible local experiment/log/media archive, never publish implicitly
+/archive/
+/runs/

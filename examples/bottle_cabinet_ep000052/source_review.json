@@ -1,0 +1,66 @@
+{
+  "sample_id": "bottle_cabinet_ep000052",
+  "task": "bottle_cabinet",
+  "decision": "pending",
+  "source_sha256": "REPLACE_AFTER_REVIEW",
+  "frames_reviewed": [
+    0,
+    33,
+    66,
+    99,
+    132,
+    165,
+    199,
+    232,
+    265,
+    298,
+    315,
+    320,
+    325,
+    330,
+    331,
+    335,
+    340,
+    345,
+    350,
+    355,
+    358,
+    361,
+    364
+  ],
+  "contact_observation": "LEFT grips99, lifts132, places165 and releases199; bottle supported sideways232–340. RIGHT pushes original outer door345–355; closed358–364. RIGHT uses backs of curled fingers, thumb separate from handle; LEFT stays clear during closure.",
+  "human_duration_seconds": 8,
+  "prompt_format": "h3_shot_v1",
+  "reference_mode": "first_last_frame",
+  "preparation_revision": "source_pose_contact_cfg_20261124",
+  "hand_roles": {
+    "transport": "LEFT",
+    "close": "RIGHT"
+  },
+  "role_evidence": {
+    "grasp": {
+      "hand": "LEFT",
+      "frame": 99,
+      "observation": "LEFT grips99, lifts132, places165 and releases199; bottle supported sideways232–340. RIGHT pushes original outer door345–355; closed358–364. RIGHT uses backs of curled fingers, thumb separate from handle; LEFT stays clear during closure."
+    },
+    "place": {
+      "hand": "LEFT",
+      "frame": 199,
+      "observation": "LEFT grips99, lifts132, places165 and releases199; bottle supported sideways232–340. RIGHT pushes original outer door345–355; closed358–364. RIGHT uses backs of curled fingers, thumb separate from handle; LEFT stays clear during closure."
+    },
+    "close": {
+      "hand": "RIGHT",
+      "frame": 350,
+      "observation": "LEFT grips99, lifts132, places165 and releases199; bottle supported sideways232–340. RIGHT pushes original outer door345–355; closed358–364. RIGHT uses backs of curled fingers, thumb separate from handle; LEFT stays clear during closure."
+    }
+  },
+  "target_description": "opaque white bottle with blue cap and gray lower band",
+  "scene_description": "White veined counter, charcoal cabinet and dark floor, dark inset door with round short gray vertical bar. Green plant in gray pot and cropped white appliance on left.",
+  "origin_description": "counter left of original cabinet opening",
+  "destination_description": "original cabinet floor",
+  "closing_mode": "dorsal_push",
+  "closing_surface": "original exterior door face beside its original vertical pull",
+  "right_hand_visibility": "outside_source_crop",
+  "motion_text": "White veined counter, charcoal cabinet and dark floor, dark inset door with round short gray vertical bar. Green plant in gray pot and cropped white appliance on left. LEFT grasps opaque white bottle with blue cap and gray lower band while supported at counter left of original cabinet opening, lifts with continuous contact, carries it into original cabinet floor, lowers until supported, releases and withdraws clear. Only after LEFT clears, RIGHT presses original exterior door face beside its original vertical pull with the backs of its curled fingers, thumb resting against its own fingers, and closes the furniture once. Keep the handle and panel rigid, attached and unchanged. The placed object becomes hidden naturally behind the closing furniture and stays inside. End closed and still. ",
+  "example_only": true
+}

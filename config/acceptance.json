@@ -1,0 +1,40 @@
+{
+  "required_count_per_task": 40,
+  "decision_values": [
+    "pending",
+    "pass",
+    "reject",
+    "uncertain"
+  ],
+  "checks": [
+    "source_task_success",
+    "anatomical_left_right_mapping_preserved",
+    "left_hand_action_sequence_matches_source",
+    "right_hand_action_sequence_matches_source",
+    "bimanual_coordination_matches_source",
+    "object_identity_and_count_preserved",
+    "initial_state_matches_source",
+    "final_state_matches_source",
+    "grasp_contact_release_events_correct",
+    "no_failed_operations_or_extra_task_actions",
+    "no_deformed_hands_fused_fingers_or_extra_limbs",
+    "no_object_penetration_teleportation_or_unexplained_motion",
+    "full_video_temporal_review_complete",
+    "quality_comparison_to_zero_wam_reference_complete",
+    "object_color_material_opacity_shape_preserved",
+    "natural_human_motion_without_empty_grasp"
+  ],
+  "evidence_required": [
+    "source_time_seconds",
+    "human_time_seconds",
+    "observation"
+  ],
+  "pass_rule": "All checks must pass with time-indexed evidence. Pending, uncertain, or missing evidence cannot be counted as accepted.",
+  "guarantee": "A prompt or successful inference call does not prove semantic alignment or defect-free video.",
+  "policy_version": "natural_task_v2",
+  "default_motion_policy": "natural",
+  "timing_policy": "Human may be faster. Preserve causal event order; exact timing is optional strict mode.",
+  "sequence_interpretation": "Hand action sequence matches meaningful task roles after excluding verified no-op robot gestures. Do not require identical finger trajectories or terminal idle poses.",
+  "comparison_scope": "Compare native-resolution visible anatomy, contact, identity/material and continuous task execution against the pinned official HumanGen references. No quantitative equality claim without a matching benchmark.",
+  "final_state_interpretation": "Preserve completed task relations and real supported placement. User explicitly allows a stable upright cup instead of an incidental source side pose caused by dropping. Preserve anatomical handedness, identity, contact and task completion; record visible pose differences. No permission for dropping, extra operations or substitutions."
+}

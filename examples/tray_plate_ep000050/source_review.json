@@ -1,0 +1,46 @@
+{
+  "sample_id": "tray_plate_ep000050",
+  "task": "tray_plate",
+  "decision": "pending",
+  "source_sha256": "REPLACE_AFTER_REVIEW",
+  "frames_reviewed": [
+    0,
+    18,
+    36,
+    54,
+    72,
+    90,
+    107,
+    125,
+    143,
+    161,
+    179,
+    197
+  ],
+  "contact_observation": "RIGHT grips72–90, lifts107–125, lowers143–161, releases179; croissant supported197. LEFT idle.",
+  "human_duration_seconds": 5.5,
+  "prompt_format": "h3_shot_v1",
+  "reference_mode": "first_last_frame",
+  "preparation_revision": "source_pose_contact_cfg_20261124",
+  "hand_roles": {
+    "transport": "RIGHT"
+  },
+  "role_evidence": {
+    "grasp": {
+      "hand": "RIGHT",
+      "frame": 90,
+      "observation": "RIGHT grips72–90, lifts107–125, lowers143–161, releases179; croissant supported197. LEFT idle."
+    },
+    "place": {
+      "hand": "RIGHT",
+      "frame": 161,
+      "observation": "RIGHT grips72–90, lifts107–125, lowers143–161, releases179; croissant supported197. LEFT idle."
+    }
+  },
+  "target_description": "golden brown croissant with layered ridges",
+  "scene_description": "Brown textured counter, black appliance cropped top; white tray and decorated plate preserve original opening positions, avoiding incidental tray bump.",
+  "origin_description": "white rectangular tray with molded rim notches",
+  "destination_description": "gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left",
+  "motion_text": "Brown textured counter, black appliance cropped top; white tray and decorated plate preserve original opening positions, avoiding incidental tray bump. RIGHT grasps golden brown croissant with layered ridges while supported at white rectangular tray with molded rim notches, lifts with continuous contact, carries it into gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left, lowers until supported, releases and withdraws clear. LEFT remains empty and idle at its original wrist. ",
+  "example_only": true
+}

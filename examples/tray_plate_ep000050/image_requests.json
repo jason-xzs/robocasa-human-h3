@@ -1,0 +1,33 @@
+{
+  "first_v1": {
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target, the original robot opening. Replace only visible robot hands and attached forearms with photoreal human hands, light tan skin, short nails and charcoal sleeves at corresponding wrists. Keep the exact camera, crop, furniture geometry, target material, object count, positions and decorations. Do not expose additional space or advance the task. Brown textured counter, black appliance cropped top; white tray and decorated plate preserve original opening positions, avoiding incidental tray bump. Target is golden brown croissant with layered ridges on white rectangular tray with molded rim notches. Destination gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left stays EMPTY. Keep every non-target food, all vessel decorations, count, apparent size and materials. LEFT and RIGHT remain empty at corresponding source wrists. One person, exactly two anatomically correct hands, initially palmar. For up-pointing fingers LEFT thumb IMAGE-LEFT and RIGHT thumb IMAGE-RIGHT. Same light-tan skin, short nails, charcoal sleeves replacing entire visible metal forearms. RIGHT has not grasped target. Image2 is ONLY identity witness for object hidden by robot in image1; opening layout and camera come only from image1. No larger field of view. If an identity witness image is supplied, use it only for the identity of the occluded object; Image 1 alone defines opening layout and pose. Output one 1536x1024 image; no border or text.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/tray_plate_ep000050/source_0000.png",
+      "${PROJECT_ROOT}/runs/batch_000050/tray_plate_ep000050/source_0036.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/tray_plate_ep000050/first_v1.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-42d54a4f-e323-42bd-9f91-cfa4d1774239.png"
+  },
+  "first_v2": {
+    "prompt": "Correct ONLY the RIGHT human hand on image-right. Its current thumb and dorsal-facing fingers are inconsistent. Keep its wrist and fingers in the same location, but show a clearly PALMAR right hand with palm creases facing the camera, four separate natural fingers pointing upper-left, and thumb on the image-right outer side. Preserve the LEFT human hand entirely. Keep the entire image, original exact camera, crop, white tray, croissant, decorated plate, other props, sleeves and skin unchanged. Exactly two anatomically correct hands, no robots. Do not move, resize, recolor or duplicate any object. This is a local hand-anatomy correction only.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/tray_plate_ep000050/first_v1.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/tray_plate_ep000050/first_v2.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-9388d2c1-8b9d-4d49-ac23-1900676895cf.png"
+  },
+  "last_v1": {
+    "prompt": "Edit this exact image into the final frame of a single RIGHT-hand transfer. Move ONLY the same golden-brown croissant from the white notched rectangular tray to rest on the existing gold-rimmed oval plate with red Greek-key ring and pale green center at upper-left. Preserve its size, layered ridges and color. White tray is empty and remains at its original pose. Both anatomically correct hands are empty, released, relaxed at the same original wrist positions, palms facing camera; LEFT thumb image-left, RIGHT thumb image-right, four fingers and one thumb each. Keep camera, crop, scale, lighting, counter, plate decoration, tray, sleeves, skin and all other objects exactly unchanged. No additional object, robot, text, watermark or change in framing. Target on plate must be supported, not floating. Output one image.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/tray_plate_ep000050/first_v2.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/tray_plate_ep000050/last_v1.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-7d43184a-b20a-4f21-8fdc-737bcd3dfef5.png"
+  }
+}

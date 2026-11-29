@@ -1,0 +1,43 @@
+{
+  "first_v1": {
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target, the original robot opening. Replace only visible robot hands and attached forearms with photoreal human hands, light tan skin, short nails and charcoal sleeves at corresponding wrists. Keep the exact camera, crop, furniture geometry, target material, object count, positions and decorations. Do not expose additional space or advance the task. White rounded-shoulder bottle, bright blue cap, gray lower band. White marble counter, dark charcoal cabinet and charcoal interior, smooth dark door. Gray pot with green plant at upper-left and cropped white/silver appliance at left. Only LEFT hand visible at the existing left wrist. Palm creases toward camera; thumb image-LEFT when fingers point up. Four relaxed separate fingers plus thumb. RIGHT stays completely outside original crop; do not add a right hand or widen camera. If an identity witness image is supplied, use it only for the identity of the occluded object; Image 1 alone defines opening layout and pose. Output one 1536x1024 image; no border or text.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/source_0000.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/first_v1.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-63c1ca28-8411-4bf3-8097-cce4294761c7.png"
+  },
+  "last_v1": {
+    "prompt": "Use case: precise-object-edit. Edit this original robot frame as the fixed canvas. Preserve source camera projection, crop, furniture pose, handles, mounting posts and stationary props. Replace only visible robot hands and forearms with photoreal light-tan human hands, short nails and charcoal sleeves at corresponding wrists. Replace the ENTIRE attached metallic forearm, not just its end. LEFT empty relaxed dorsal hand, thumb on image-right when fingers point image-up, at its existing wrist, clear of furniture. RIGHT empty fully curled loose fist, palm creases toward camera and thumb on image-right when knuckles point image-up; thumb rests on its own curled fingers. The backs of curled fingers contact the original front surface. No thumb or finger hooks behind a handle and no handle is enclosed in the fist. White marble counter, dark charcoal cabinet and charcoal interior, smooth dark door. Bottle is inside cabinet and hidden; none on counter. Preserve original vertical gray ROUND bar, circular end cap, exact diameter and length relative to panel. Plant in gray pot and cropped white/silver appliance stay at source locations. RIGHT thumb touches own fingers; handle separate from fist. Single closed door, no extra panel. Preserve handle length relative to the panel; natural hand occlusion is allowed. Do not lengthen, move or erase a handle to make it visible around the fist. No additional visible scene, robot remnants or labels. One 1536x1024 image.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/source_0364.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/last_v1.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-07a9ae06-6568-436a-a43f-801b7a99aba4.png"
+  },
+  "first_v2": {
+    "prompt": "Use case: precise-object-edit. Edit ONLY the visible human hand in Image 1. It incorrectly shows an anatomical RIGHT palm attached to the LEFT wrist. Replace with anatomical LEFT palm: palm creases toward camera, thumb and thenar mound on IMAGE-LEFT when fingertips point IMAGE-UP; little finger on image-right. Four separate relaxed fingers and one thumb. Keep existing wrist, sleeve, bottle, plant, cabinet, countertop, appliance, camera and EVERY non-hand pixel unchanged. Right hand remains outside crop. One1536x1024 image.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/first_v1.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/first_v2.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-1dca282c-71d1-4995-a476-0fa4ee10fdb5.png"
+  },
+  "last_v2": {
+    "prompt": "Use case: precise-object-edit. Image1 human final edit target; Image2 exact robot source. Correct ONLY original handle and its occlusion by RIGHT fist. Current handle has been lengthened upward: its top should match the source position beside the curled right fingers, not extend far above the fist. Restore the source gray round handle to its original door-relative length and mounting coordinates; natural overlap by RIGHT hand is expected, do not stretch it to keep it visible. Keep RIGHT palmar fist anatomy and all other human and furniture details unchanged; no handle grasp. One1536x1024 image.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/last_v1.png",
+      "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/source_0364.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/last_v2.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-d2c9f33c-8f35-4f6b-9ff8-c9bf22cf09ba.png"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "first_v1": {
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target, the original robot opening. Replace only visible robot hands and attached forearms with photoreal human hands, light tan skin, short nails and charcoal sleeves at corresponding wrists. Keep the exact camera, crop, furniture geometry, target material, object count, positions and decorations. Do not expose additional space or advance the task. White counter; yellow-green lemon stays on source plate, dark brown oblong food on brown cutting board at left, cropped dark appliance at top. Target is red bell pepper with green stem on plain white oval plate. Destination gray-white marble bowl upper-right stays EMPTY. Keep every non-target food, all vessel decorations, count, apparent size and materials. LEFT and RIGHT remain empty at corresponding source wrists. One person, exactly two anatomically correct hands, initially palmar. For up-pointing fingers LEFT thumb IMAGE-LEFT and RIGHT thumb IMAGE-RIGHT. Same light-tan skin, short nails, charcoal sleeves replacing entire visible metal forearms. RIGHT has not grasped target. Image2 is ONLY identity witness for object hidden by robot in image1; opening layout and camera come only from image1. No larger field of view. If an identity witness image is supplied, use it only for the identity of the occluded object; Image 1 alone defines opening layout and pose. Output one 1536x1024 image; no border or text.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/plate_bowl_ep000051/source_0000.png",
+      "${PROJECT_ROOT}/runs/batch_000050/plate_bowl_ep000051/source_0038.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/plate_bowl_ep000051/first_v1.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-123e13ca-026e-46b9-bdea-f2d97a196bf5.png"
+  },
+  "last_v1": {
+    "prompt": "Edit this exact image into the final frame after one natural RIGHT-hand food transfer. Preserve precisely this camera, crop, scale, perspective, lighting, all furniture, vessels and stationary props. Move ONLY the red bell pepper with green stem from the plain white oval plate to rest securely INSIDE the existing gray-white marble bowl upper-right. It must be the same single object with identical material, markings, shape and physical size; a natural resting rotation is allowed. All non-target foods remain on their original source plate, and all other props remain at their exact input positions. Scene identity: White counter; yellow-green lemon stays on source plate, dark brown oblong food on brown cutting board at left, cropped dark appliance at top. The target must be absent from its original source position. Both anatomically correct human hands have already released it and are empty, relaxed, back at their original input wrist positions. LEFT hand remains idle, unchanged; RIGHT hand has returned empty after placing. Exactly two hands from one person, same light-tan skin, short nails and charcoal sleeves. Preserve hand laterality: for upward-pointing fingers and visible palms the LEFT thumb is image-left, RIGHT thumb image-right. Do not change or widen view, do not move or resize any plate/bowl/tray, do not add food or object copies. Keep any naturally cropped bowl cropped as in input, no invented extra area. No robot, text, arrows, labels, watermark. Output a single realistic image.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/plate_bowl_ep000051/first_v1.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/plate_bowl_ep000051/last_v1.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-88b7d99e-24c9-4766-a8db-ec7e5284b15d.png"
+  }
+}

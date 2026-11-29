@@ -1,0 +1,21 @@
+{
+  "recipe": "sequential_v6",
+  "batch_size": 10,
+  "episode_order": "ascending_official_index",
+  "first_episode_index": 0,
+  "accepted_inventory": "runs/accepted.json",
+  "reuse_accepted": true,
+  "retry_previous_failures_after_improvement": true,
+  "automatic_chat": false,
+  "target_per_task": 40,
+  "inference": {
+    "seed": 20261026,
+    "steps": 50,
+    "width": 1152,
+    "height": 768,
+    "fps": 24
+  },
+  "note": "Sequential production work replaces the old fixed-cohort comparison. Quality requirements remain unchanged.",
+  "preparation_revision": "source_pose_contact_cfg_20261124",
+  "known_accepted_inventory": "config/accepted_episode_ids.json"
+}

@@ -1,0 +1,22 @@
+# Install torch/torchvision and matching FlashAttention3 separately.
+transformers==4.57.1
+diffusers==0.37.0
+accelerate==1.14.0
+xfuser==0.7.0
+yunchang==0.6.4
+safetensors==0.8.0
+huggingface_hub==0.36.2
+numpy==1.26.4
+Pillow==13.0.0
+opencv-python-headless==4.11.0.86
+pyarrow==25.0.1
+av==18.1.0
+einops==0.8.2
+omegaconf==2.3.1
+imageio==2.38.1
+imageio-ffmpeg==0.6.0
+sentencepiece==0.2.2
+tokenizers==0.22.2
+pandas==3.0.5
+requests==2.34.2
+packaging==26.3

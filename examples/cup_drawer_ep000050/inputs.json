@@ -1,0 +1,93 @@
+{
+  "preparation_revision": "source_pose_contact_cfg_20261124",
+  "geometry_review": {
+    "first": {
+      "decision": "pending",
+      "image_sha256": "f6f668bb23ff470556073ea022bda1db90033bcf7818d1cff792ee9ad917aa9f",
+      "source_frame": 0,
+      "camera_and_crop": "Source0 crop and drawer projection retained.",
+      "furniture_and_hardware": "Original brown drawer outline, groove and silver two-post bar retained.",
+      "object_inventory_and_scale": "Single green handleless tapered cup at source location and size. Purple eggplant, cropped appliance and toaster retained. v2 replaces spurious logo with white lift lever on black vertical slot.",
+      "target_shape_material_scale": "Single green handleless tapered cup at source location and size.",
+      "handle_panel_mounts": "Original brown drawer outline, groove and silver two-post bar retained.",
+      "stationary_objects": "Purple eggplant, cropped appliance and toaster retained. v2 replaces spurious logo with white lift lever on black vertical slot.",
+      "hand_roles": "LEFT open palm thumb image-left. RIGHT empty palmar loose fist thumb image-right, clear of furniture.",
+      "comparison": {
+        "path": "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/first_comparison.jpg",
+        "sha256": "8e821dbeedf563fb6aa3b2e0ed4ba8d9493256c0ce8d3925166af34458a53289",
+        "source_frame": 0,
+        "source_video_sha256": "16e368f3d27eede65fbf556019a3dd16fc023b52deec0dd0a998d5b38cafde13",
+        "image_sha256": "f6f668bb23ff470556073ea022bda1db90033bcf7818d1cff792ee9ad917aa9f",
+        "source_dimensions": [
+          256,
+          170
+        ],
+        "condition_dimensions": [
+          1536,
+          1024
+        ],
+        "quality_decision": null
+      }
+    },
+    "last": {
+      "decision": "pending",
+      "image_sha256": "7dbb98faa72d339ac214a9aa602060cdf03dc704cd41eccc8840071b0786466c",
+      "source_frame": 223,
+      "camera_and_crop": "Original opening viewpoint, omitting later source head turn; field of view unchanged.",
+      "furniture_and_hardware": "Same brown drawer slid inward, original groove and horizontal bar; no added hardware.",
+      "object_inventory_and_scale": "Cup absent from counter, hidden in closed drawer; supported placement remains video check. Eggplant, toaster lever/controls and cropped appliance remain in same locations as first.",
+      "target_shape_material_scale": "Cup absent from counter, hidden in closed drawer; supported placement remains video check.",
+      "handle_panel_mounts": "Same brown drawer slid inward, original groove and horizontal bar; no added hardware.",
+      "stationary_objects": "Eggplant, toaster lever/controls and cropped appliance remain in same locations as first.",
+      "hand_roles": "v2 places RIGHT empty palmar fist against front above/beside right end of bar. Thumb rests on own fingers; handle outside and below fist. LEFT empty palm clear of drawer.",
+      "comparison": {
+        "path": "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/last_comparison.jpg",
+        "sha256": "2789cfbba064cb46fc7d8663cc87c5392f8276076364b1283439e527333687c5",
+        "source_frame": 223,
+        "source_video_sha256": "16e368f3d27eede65fbf556019a3dd16fc023b52deec0dd0a998d5b38cafde13",
+        "image_sha256": "7dbb98faa72d339ac214a9aa602060cdf03dc704cd41eccc8840071b0786466c",
+        "source_dimensions": [
+          256,
+          170
+        ],
+        "condition_dimensions": [
+          1536,
+          1024
+        ],
+        "quality_decision": null
+      }
+    }
+  },
+  "first": {
+    "path": "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/first_v2.png",
+    "sha256": "f6f668bb23ff470556073ea022bda1db90033bcf7818d1cff792ee9ad917aa9f",
+    "decision": "pending",
+    "observation": "Source0 crop and drawer projection retained. Original brown drawer outline, groove and silver two-post bar retained. Single green handleless tapered cup at source location and size. Purple eggplant, cropped appliance and toaster retained. v2 replaces spurious logo with white lift lever on black vertical slot. LEFT open palm thumb image-left. RIGHT empty palmar loose fist thumb image-right, clear of furniture."
+  },
+  "last": {
+    "path": "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/last_v2.png",
+    "sha256": "7dbb98faa72d339ac214a9aa602060cdf03dc704cd41eccc8840071b0786466c",
+    "decision": "pending",
+    "observation": "Original opening viewpoint, omitting later source head turn; field of view unchanged. Same brown drawer slid inward, original groove and horizontal bar; no added hardware. Cup absent from counter, hidden in closed drawer; supported placement remains video check. Eggplant, toaster lever/controls and cropped appliance remain in same locations as first. v2 places RIGHT empty palmar fist against front above/beside right end of bar. Thumb rests on own fingers; handle outside and below fist. LEFT empty palm clear of drawer."
+  },
+  "pair_review": {
+    "decision": "pending",
+    "observation": "Source overview, native endpoints, dense closing frames and corrected human endpoints/comparisons actually inspected. First v1 logo and last v1 floating fist rejected."
+  },
+  "canvas_review": {
+    "decision": "pending",
+    "first_sha256": "f6f668bb23ff470556073ea022bda1db90033bcf7818d1cff792ee9ad917aa9f",
+    "last_sha256": "7dbb98faa72d339ac214a9aa602060cdf03dc704cd41eccc8840071b0786466c",
+    "camera": "Fixed source opening camera without wider field; source late head turn omitted.",
+    "stationary_props": "Toaster lever, eggplant and cropped appliance unchanged.",
+    "target_transition": "One green cup from counter to supported drawer interior, hidden when closed.",
+    "hardware_transition": "Original drawer translates inward; original two-post silver bar remains separate from RIGHT fist."
+  },
+  "opening_contact_posture": {
+    "decision": "pending",
+    "first_sha256": "f6f668bb23ff470556073ea022bda1db90033bcf7818d1cff792ee9ad917aa9f",
+    "visibility": "visible_curled",
+    "observation": "RIGHT empty palmar curled hand at original right wrist, clear of furniture; LEFT open palm at original left wrist."
+  },
+  "example_only": true
+}

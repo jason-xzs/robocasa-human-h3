@@ -1,0 +1,65 @@
+{
+  "sample_id": "cup_drawer_ep000050",
+  "task": "cup_drawer",
+  "decision": "pending",
+  "source_sha256": "REPLACE_AFTER_REVIEW",
+  "frames_reviewed": [
+    0,
+    20,
+    41,
+    61,
+    81,
+    101,
+    122,
+    142,
+    162,
+    168,
+    173,
+    178,
+    182,
+    183,
+    188,
+    193,
+    198,
+    203,
+    208,
+    213,
+    218,
+    223
+  ],
+  "contact_observation": "LEFT grips green cup61–81, lifts101, carries122–142, lowers/releases162; cup supported upright168–193. RIGHT curls173–183 and pushes original drawer front188–203 with backs of fingers, without an opposed-thumb handle grip. Closed208–223, LEFT clear.",
+  "human_duration_seconds": 8,
+  "prompt_format": "h3_shot_v1",
+  "reference_mode": "first_last_frame",
+  "preparation_revision": "source_pose_contact_cfg_20261124",
+  "hand_roles": {
+    "transport": "LEFT",
+    "close": "RIGHT"
+  },
+  "role_evidence": {
+    "grasp": {
+      "hand": "LEFT",
+      "frame": 81,
+      "observation": "LEFT grips green cup61–81, lifts101, carries122–142, lowers/releases162; cup supported upright168–193. RIGHT curls173–183 and pushes original drawer front188–203 with backs of fingers, without an opposed-thumb handle grip. Closed208–223, LEFT clear."
+    },
+    "place": {
+      "hand": "LEFT",
+      "frame": 162,
+      "observation": "LEFT grips green cup61–81, lifts101, carries122–142, lowers/releases162; cup supported upright168–193. RIGHT curls173–183 and pushes original drawer front188–203 with backs of fingers, without an opposed-thumb handle grip. Closed208–223, LEFT clear."
+    },
+    "close": {
+      "hand": "RIGHT",
+      "frame": 193,
+      "observation": "LEFT grips green cup61–81, lifts101, carries122–142, lowers/releases162; cup supported upright168–193. RIGHT curls173–183 and pushes original drawer front188–203 with backs of fingers, without an opposed-thumb handle grip. Closed208–223, LEFT clear."
+    }
+  },
+  "target_description": "green tapered handleless cup",
+  "scene_description": "White marble counter, brown wooden drawer front with rectangular groove and horizontal round silver bar on two posts. Silver toaster with white lift lever and two lower controls upper-left, purple eggplant near top-left, cropped gray appliance left.",
+  "origin_description": "counter left of open drawer",
+  "destination_description": "original wooden drawer floor",
+  "closing_mode": "dorsal_push",
+  "closing_surface": "original outward-facing drawer front just above the horizontal handle",
+  "right_hand_visibility": "visible_curled",
+  "motion_text": "White marble counter, brown wooden drawer front with rectangular groove and horizontal round silver bar on two posts. Silver toaster with white lift lever and two lower controls upper-left, purple eggplant near top-left, cropped gray appliance left. LEFT grasps green tapered handleless cup while supported at counter left of open drawer, lifts with continuous contact, carries it into original wooden drawer floor, lowers until supported, releases and withdraws clear. Only after LEFT clears, RIGHT presses original outward-facing drawer front just above the horizontal handle with the backs of its curled fingers, thumb resting against its own fingers, and closes the furniture once. Keep the handle and panel rigid, attached and unchanged. The placed object becomes hidden naturally behind the closing furniture and stays inside. End closed and still. ",
+  "example_only": true
+}

@@ -1,0 +1,87 @@
+{
+  "preparation_revision": "source_pose_contact_cfg_20261124",
+  "geometry_review": {
+    "first": {
+      "decision": "pending",
+      "image_sha256": "0fb60c249022b71094439547b737c7f942983e83120cfd50bd7a9358b24b26b1",
+      "source_frame": 0,
+      "camera_and_crop": "First/last image pair retains source opening projection, crop, vessel positions and scale. Late incidental source head turn omitted; no wider field or newly exposed room.",
+      "furniture_and_hardware": "Original plain white oval plate and gray-white marble bowl upper-right preserve rims, pattern, material and relative dimensions; no new furniture or hardware.",
+      "object_inventory_and_scale": "One red bell pepper with green stem remains on plain white oval plate; receiving vessel empty. White counter; yellow-green lemon stays on source plate, dark brown oblong food on brown cutting board at left, cropped dark appliance at top.",
+      "target_shape_material_scale": "One red bell pepper with green stem remains on plain white oval plate; receiving vessel empty.",
+      "handle_panel_mounts": "Original plain white oval plate and gray-white marble bowl upper-right preserve rims, pattern, material and relative dimensions; no new furniture or hardware.",
+      "stationary_objects": "White counter; yellow-green lemon stays on source plate, dark brown oblong food on brown cutting board at left, cropped dark appliance at top.",
+      "hand_roles": "Exactly LEFT and RIGHT human hands at source-side wrists, coherent thumbs and four fingers, same tan skin and charcoal sleeves; both empty in endpoints, RIGHT is designated transport hand.",
+      "comparison": {
+        "path": "${PROJECT_ROOT}/runs/batch_000050/plate_bowl_ep000051/first_comparison.jpg",
+        "sha256": "6b5ea3ebb65a95f7661f44e282f59527066a5ef9d8577dcd0a700533aeeed2ae",
+        "source_frame": 0,
+        "source_video_sha256": "5337c94f456a50d18623f2704791bdd37e1d48799e5ab41fe77f71928a41a87a",
+        "image_sha256": "0fb60c249022b71094439547b737c7f942983e83120cfd50bd7a9358b24b26b1",
+        "source_dimensions": [
+          256,
+          170
+        ],
+        "condition_dimensions": [
+          1536,
+          1024
+        ],
+        "quality_decision": null
+      }
+    },
+    "last": {
+      "decision": "pending",
+      "image_sha256": "026d60de494a4e699944ec6920de0ab5c416828845cadb205160a854e935d442",
+      "source_frame": 210,
+      "camera_and_crop": "First/last image pair retains source opening projection, crop, vessel positions and scale. Late incidental source head turn omitted; no wider field or newly exposed room.",
+      "furniture_and_hardware": "Original plain white oval plate and gray-white marble bowl upper-right preserve rims, pattern, material and relative dimensions; no new furniture or hardware.",
+      "object_inventory_and_scale": "Same red bell pepper with green stem rests supported in/on gray-white marble bowl upper-right; absent from source vessel; material, shape and physical size retained with natural resting pose. White counter; yellow-green lemon stays on source plate, dark brown oblong food on brown cutting board at left, cropped dark appliance at top.",
+      "target_shape_material_scale": "Same red bell pepper with green stem rests supported in/on gray-white marble bowl upper-right; absent from source vessel; material, shape and physical size retained with natural resting pose.",
+      "handle_panel_mounts": "Original plain white oval plate and gray-white marble bowl upper-right preserve rims, pattern, material and relative dimensions; no new furniture or hardware.",
+      "stationary_objects": "White counter; yellow-green lemon stays on source plate, dark brown oblong food on brown cutting board at left, cropped dark appliance at top.",
+      "hand_roles": "Exactly LEFT and RIGHT human hands at source-side wrists, coherent thumbs and four fingers, same tan skin and charcoal sleeves; both empty in endpoints, RIGHT is designated transport hand.",
+      "comparison": {
+        "path": "${PROJECT_ROOT}/runs/batch_000050/plate_bowl_ep000051/last_comparison.jpg",
+        "sha256": "b8380ae1f065db6c49c8caa363bddf37ec1939797c5534e3958fb4b9c96987d9",
+        "source_frame": 210,
+        "source_video_sha256": "5337c94f456a50d18623f2704791bdd37e1d48799e5ab41fe77f71928a41a87a",
+        "image_sha256": "026d60de494a4e699944ec6920de0ab5c416828845cadb205160a854e935d442",
+        "source_dimensions": [
+          256,
+          170
+        ],
+        "condition_dimensions": [
+          1536,
+          1024
+        ],
+        "quality_decision": null
+      }
+    }
+  },
+  "first": {
+    "path": "${PROJECT_ROOT}/runs/batch_000050/plate_bowl_ep000051/first_v1.png",
+    "sha256": "0fb60c249022b71094439547b737c7f942983e83120cfd50bd7a9358b24b26b1",
+    "decision": "pending",
+    "observation": "First/last image pair retains source opening projection, crop, vessel positions and scale. Late incidental source head turn omitted; no wider field or newly exposed room. Original plain white oval plate and gray-white marble bowl upper-right preserve rims, pattern, material and relative dimensions; no new furniture or hardware. One red bell pepper with green stem remains on plain white oval plate; receiving vessel empty. White counter; yellow-green lemon stays on source plate, dark brown oblong food on brown cutting board at left, cropped dark appliance at top. Exactly LEFT and RIGHT human hands at source-side wrists, coherent thumbs and four fingers, same tan skin and charcoal sleeves; both empty in endpoints, RIGHT is designated transport hand."
+  },
+  "last": {
+    "path": "${PROJECT_ROOT}/runs/batch_000050/plate_bowl_ep000051/last_v1.png",
+    "sha256": "026d60de494a4e699944ec6920de0ab5c416828845cadb205160a854e935d442",
+    "decision": "pending",
+    "observation": "First/last image pair retains source opening projection, crop, vessel positions and scale. Late incidental source head turn omitted; no wider field or newly exposed room. Original plain white oval plate and gray-white marble bowl upper-right preserve rims, pattern, material and relative dimensions; no new furniture or hardware. Same red bell pepper with green stem rests supported in/on gray-white marble bowl upper-right; absent from source vessel; material, shape and physical size retained with natural resting pose. White counter; yellow-green lemon stays on source plate, dark brown oblong food on brown cutting board at left, cropped dark appliance at top. Exactly LEFT and RIGHT human hands at source-side wrists, coherent thumbs and four fingers, same tan skin and charcoal sleeves; both empty in endpoints, RIGHT is designated transport hand."
+  },
+  "pair_review": {
+    "decision": "pending",
+    "observation": "Actually viewed source opening/end comparisons and human endpoint pair. Only target relocation changes task state; hands are empty. RIGHT grasps76–95, lifts115–134, carries153, lowers/releases172; pepper supported191–210. LEFT idle."
+  },
+  "canvas_review": {
+    "decision": "pending",
+    "first_sha256": "0fb60c249022b71094439547b737c7f942983e83120cfd50bd7a9358b24b26b1",
+    "last_sha256": "026d60de494a4e699944ec6920de0ab5c416828845cadb205160a854e935d442",
+    "camera": "First/last image pair retains source opening projection, crop, vessel positions and scale. Late incidental source head turn omitted; no wider field or newly exposed room.",
+    "stationary_props": "White counter; yellow-green lemon stays on source plate, dark brown oblong food on brown cutting board at left, cropped dark appliance at top.",
+    "target_transition": "Same red bell pepper with green stem rests supported in/on gray-white marble bowl upper-right; absent from source vessel; material, shape and physical size retained with natural resting pose.",
+    "hardware_transition": "Original plain white oval plate and gray-white marble bowl upper-right preserve rims, pattern, material and relative dimensions; no new furniture or hardware."
+  },
+  "example_only": true
+}

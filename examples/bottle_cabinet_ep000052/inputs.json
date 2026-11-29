@@ -1,0 +1,93 @@
+{
+  "preparation_revision": "source_pose_contact_cfg_20261124",
+  "geometry_review": {
+    "first": {
+      "decision": "pending",
+      "image_sha256": "42b4cceeeca1e0b7a291feaed86fc4158a2fad09b01cb4e1eaaebee2ddf81798",
+      "source_frame": 0,
+      "camera_and_crop": "Source0 crop and projection preserved; no widened view.",
+      "furniture_and_hardware": "Original open cabinet boundary and floor retained. First v2 corrects LEFT palm anatomy. Last v2 shortens the gray round bar to match original panel-relative length.",
+      "object_inventory_and_scale": "opaque white bottle with blue cap and gray lower band at source0 position and scale. Green plant in gray pot and cropped white appliance on left.",
+      "target_shape_material_scale": "opaque white bottle with blue cap and gray lower band at source0 position and scale.",
+      "handle_panel_mounts": "Original open cabinet boundary and floor retained. First v2 corrects LEFT palm anatomy. Last v2 shortens the gray round bar to match original panel-relative length.",
+      "stationary_objects": "Green plant in gray pot and cropped white appliance on left.",
+      "hand_roles": "LEFT palm faces camera, thumb image-left at corresponding source wrist; RIGHT outside original crop.",
+      "comparison": {
+        "path": "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/first_comparison.jpg",
+        "sha256": "ca303bae04e65e6a1afdd830784451f41060e3d1ba4107524ce18bfcac502fe4",
+        "source_frame": 0,
+        "source_video_sha256": "594252b352d9498a52aeba7273acab39cdc96100be206dc280ad6f3f5e38b1b9",
+        "image_sha256": "42b4cceeeca1e0b7a291feaed86fc4158a2fad09b01cb4e1eaaebee2ddf81798",
+        "source_dimensions": [
+          256,
+          170
+        ],
+        "condition_dimensions": [
+          1536,
+          1024
+        ],
+        "quality_decision": null
+      }
+    },
+    "last": {
+      "decision": "pending",
+      "image_sha256": "34b493dcb55ec86bdb2eab0f61786994726a331ca9749189e315f7099832f82d",
+      "source_frame": 364,
+      "camera_and_crop": "Source364 closed-door viewpoint and crop preserved.",
+      "furniture_and_hardware": "Single rigid closed panel with original inset/smooth outline and original pull. First v2 corrects LEFT palm anatomy. Last v2 shortens the gray round bar to match original panel-relative length.",
+      "object_inventory_and_scale": "Bottle absent from counter, hidden behind closed door; actual supported placement still requires video review. Green plant in gray pot and cropped white appliance on left.",
+      "target_shape_material_scale": "Bottle absent from counter, hidden behind closed door; actual supported placement still requires video review.",
+      "handle_panel_mounts": "Single rigid closed panel with original inset/smooth outline and original pull. First v2 corrects LEFT palm anatomy. Last v2 shortens the gray round bar to match original panel-relative length.",
+      "stationary_objects": "Green plant in gray pot and cropped white appliance on left.",
+      "hand_roles": "RIGHT palmar fist: four coherent curled fingers, thumb image-right resting on own fingers, finger backs face door; handle outside fist. LEFT empty dorsal resting hand clear of door.",
+      "comparison": {
+        "path": "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/last_comparison.jpg",
+        "sha256": "0316a9201ccfa9861a2cc4e9f07e95ac79cbbfd26dab3a4ea1bca53bc07315d1",
+        "source_frame": 364,
+        "source_video_sha256": "594252b352d9498a52aeba7273acab39cdc96100be206dc280ad6f3f5e38b1b9",
+        "image_sha256": "34b493dcb55ec86bdb2eab0f61786994726a331ca9749189e315f7099832f82d",
+        "source_dimensions": [
+          256,
+          170
+        ],
+        "condition_dimensions": [
+          1536,
+          1024
+        ],
+        "quality_decision": null
+      }
+    }
+  },
+  "first": {
+    "path": "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/first_v2.png",
+    "sha256": "42b4cceeeca1e0b7a291feaed86fc4158a2fad09b01cb4e1eaaebee2ddf81798",
+    "decision": "pending",
+    "observation": "Source0 crop and projection preserved; no widened view. Original open cabinet boundary and floor retained. First v2 corrects LEFT palm anatomy. Last v2 shortens the gray round bar to match original panel-relative length. opaque white bottle with blue cap and gray lower band at source0 position and scale. Green plant in gray pot and cropped white appliance on left. LEFT palm faces camera, thumb image-left at corresponding source wrist; RIGHT outside original crop."
+  },
+  "last": {
+    "path": "${PROJECT_ROOT}/runs/batch_000050/bottle_cabinet_ep000052/last_v2.png",
+    "sha256": "34b493dcb55ec86bdb2eab0f61786994726a331ca9749189e315f7099832f82d",
+    "decision": "pending",
+    "observation": "Source364 closed-door viewpoint and crop preserved. Single rigid closed panel with original inset/smooth outline and original pull. First v2 corrects LEFT palm anatomy. Last v2 shortens the gray round bar to match original panel-relative length. Bottle absent from counter, hidden behind closed door; actual supported placement still requires video review. Green plant in gray pot and cropped white appliance on left. RIGHT palmar fist: four coherent curled fingers, thumb image-right resting on own fingers, finger backs face door; handle outside fist. LEFT empty dorsal resting hand clear of door."
+  },
+  "pair_review": {
+    "decision": "pending",
+    "observation": "Source twelve-frame overview, native endpoints and dense closing contact sheet actually viewed. Chosen human endpoints and source-condition comparisons actually viewed; rejected intermediate images retained. First v2 corrects LEFT palm anatomy. Last v2 shortens the gray round bar to match original panel-relative length."
+  },
+  "canvas_review": {
+    "decision": "pending",
+    "first_sha256": "42b4cceeeca1e0b7a291feaed86fc4158a2fad09b01cb4e1eaaebee2ddf81798",
+    "last_sha256": "34b493dcb55ec86bdb2eab0f61786994726a331ca9749189e315f7099832f82d",
+    "camera": "Uses original endpoint projections, permitting only source camera movement.",
+    "stationary_props": "Original counter, appliances, plant and food; objects exposed by closing door match source endpoint.",
+    "target_transition": "One original bottle from counter to supported cabinet floor, hidden after closure; no identity or opacity substitution.",
+    "hardware_transition": "One original panel rotates closed; handle shape and original location maintained."
+  },
+  "opening_contact_posture": {
+    "decision": "pending",
+    "first_sha256": "42b4cceeeca1e0b7a291feaed86fc4158a2fad09b01cb4e1eaaebee2ddf81798",
+    "visibility": "outside_source_crop",
+    "observation": "RIGHT outside original source0 crop; only LEFT visible at opening, no early extra RIGHT hand."
+  },
+  "example_only": true
+}

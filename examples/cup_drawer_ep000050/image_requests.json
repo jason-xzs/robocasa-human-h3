@@ -1,0 +1,44 @@
+{
+  "first_v1": {
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target, the original robot opening. Replace only visible robot hands and attached forearms with photoreal human hands, light tan skin, short nails and charcoal sleeves at corresponding wrists. Keep the exact camera, crop, furniture geometry, target material, object count, positions and decorations. Do not expose additional space or advance the task. Green tapered handleless cup on white marble countertop. Brown wooden open drawer, horizontal pale gray bar handle with exactly two posts on original front panel. Silver toaster upper-left, gray cropped appliance right. Small purple eggplant at top-left. LEFT at original left wrist, palm toward viewer and thumb image-left when fingers point up; separate relaxed fingers. RIGHT at original right wrist is an empty loose fist, palm creases toward viewer, thumb resting on own curled fingers on image-right. Neither hand contacts cup, handle or furniture yet. If an identity witness image is supplied, use it only for the identity of the occluded object; Image 1 alone defines opening layout and pose. Output one 1536x1024 image; no border or text.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/source_0000.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/first_v1.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-f272bfbd-6026-4c9e-b397-09d0ed9a2f1e.png"
+  },
+  "first_v2": {
+    "prompt": "Use case: precise-object-edit. Image 1 is human opening edit target; Image 2 exact robot source. Correct ONLY the toaster front: the white mark is a physical bread-lift LEVER on a vertical slot, NOT an Apple logo. Replace the Apple logo with the original white lever and thin slot at their exact source position; preserve original two small lower controls. Keep toaster silhouette and surface, eggplant, cup, open drawer, handle, two correctly handed human hands, sleeves and camera EXACTLY unchanged. One1536x1024 image.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/first_v1.png",
+      "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/source_0000.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/first_v2.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-1962b061-5c66-4706-906e-b76e84b73886.png"
+  },
+  "last_v1": {
+    "prompt": "Use case: precise-object-edit. Edit Image 1, the approved HUMAN OPENING, as the fixed canvas. Image 2 is the original ROBOT END only to identify closed furniture, its handle and mounts; do not copy its camera shift, robot limbs or background layout. Complete this one task: same green tapered handleless cup is fully inside the original furniture and hidden after closure. Remove the target from the countertop without adding a second object. Close the existing sliding drawer with its original hinge/slide, preserving its true thickness, front decoration, handle length, mount positions and material. LEFT is empty and withdrawn clear. RIGHT remains the SAME EMPTY FIST as Image 1, thumb against its own fingers, backs of curled fingers touching the original front/bar area; no hook or pinch around the handle. Keep the camera, cropped boundaries and EVERY stationary prop from Image 1 in place, including silhouettes, cut/broken edges, appliance controls and markings. Only the task object, articulated furniture and two human arms can change. Do not invent appliances or a sink in areas uncovered by a moving hand. Keep corrected toaster white lever on vertical black slot and two small controls exactly unchanged, not a logo. Eggplant, appliances and counter stay fixed. RIGHT fist finger backs touch original front just ABOVE bar; thumb against own fingers, bar outside/below fist. LEFT empty and clear. Single fully closed original drawer. One 1536x1024 image, no text.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/first_v2.png",
+      "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/source_0223.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/last_v1.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-40df5b66-9c7e-44b5-8a55-c185d5c25427.png"
+  },
+  "last_v2": {
+    "prompt": "Use case: precise-object-edit. Image1 is the human final frame. The RIGHT empty fist is currently too low and not touching drawer. Move ONLY the existing RIGHT forearm and same fist to press the existing wooden front immediately ABOVE the horizontal metal handle (approximately hand center x1160 y200 on1536x1024canvas). Back surfaces of curled fingers physically touch wood; palm creases face camera, thumb on image-right against its own fingers. Handle remains BELOW the fist and outside fingers, never grasped. LEFT hand and ALL scene pixels including drawer position, bar/two mounts, toaster lever/controls, eggplant and camera stay unchanged. No additional hand. One1536x1024 image.",
+    "referenced_image_paths": [
+      "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/last_v1.png"
+    ],
+    "transparent_background": false,
+    "output_path": "${PROJECT_ROOT}/runs/batch_000050/cup_drawer_ep000050/last_v2.png",
+    "tool": "built-in image_gen",
+    "original_output": "${IMAGEGEN_OUTPUT}/exec-c32741a0-2317-4b15-a135-1343a7e91c5e.png"
+  }
+}

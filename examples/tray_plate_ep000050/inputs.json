@@ -1,0 +1,87 @@
+{
+  "preparation_revision": "source_pose_contact_cfg_20261124",
+  "geometry_review": {
+    "first": {
+      "decision": "pending",
+      "image_sha256": "8c2ec438d467e74add4e322acf068639951e5b1208b631df1091752ecdf97328",
+      "source_frame": 0,
+      "camera_and_crop": "First/last image pair retains source opening projection, crop, vessel positions and scale. Late incidental source head turn omitted; no wider field or newly exposed room.",
+      "furniture_and_hardware": "Original white rectangular tray with molded rim notches and gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left preserve rims, pattern, material and relative dimensions; no new furniture or hardware.",
+      "object_inventory_and_scale": "One golden brown croissant with layered ridges remains on white rectangular tray with molded rim notches; receiving vessel empty. Brown textured counter, black appliance cropped top; white tray and decorated plate preserve original opening positions, avoiding incidental tray bump.",
+      "target_shape_material_scale": "One golden brown croissant with layered ridges remains on white rectangular tray with molded rim notches; receiving vessel empty.",
+      "handle_panel_mounts": "Original white rectangular tray with molded rim notches and gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left preserve rims, pattern, material and relative dimensions; no new furniture or hardware.",
+      "stationary_objects": "Brown textured counter, black appliance cropped top; white tray and decorated plate preserve original opening positions, avoiding incidental tray bump.",
+      "hand_roles": "Exactly LEFT and RIGHT human hands at source-side wrists, coherent thumbs and four fingers, same tan skin and charcoal sleeves; both empty in endpoints, RIGHT is designated transport hand.",
+      "comparison": {
+        "path": "${PROJECT_ROOT}/runs/batch_000050/tray_plate_ep000050/first_comparison.jpg",
+        "sha256": "b26f84084d5c6f957f5038fd25eb3516aded6364cfb4253f0040c27caca205b0",
+        "source_frame": 0,
+        "source_video_sha256": "28a67f99861819d3ace55e2a12e979ff88b6838962d7d77408c09af8a288deb8",
+        "image_sha256": "8c2ec438d467e74add4e322acf068639951e5b1208b631df1091752ecdf97328",
+        "source_dimensions": [
+          256,
+          170
+        ],
+        "condition_dimensions": [
+          1536,
+          1024
+        ],
+        "quality_decision": null
+      }
+    },
+    "last": {
+      "decision": "pending",
+      "image_sha256": "a259630919ad5725e3ddc00561bcf8c9a15216cb1d01e32990ba029a785e2261",
+      "source_frame": 197,
+      "camera_and_crop": "First/last image pair retains source opening projection, crop, vessel positions and scale. Late incidental source head turn omitted; no wider field or newly exposed room.",
+      "furniture_and_hardware": "Original white rectangular tray with molded rim notches and gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left preserve rims, pattern, material and relative dimensions; no new furniture or hardware.",
+      "object_inventory_and_scale": "Same golden brown croissant with layered ridges rests supported in/on gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left; absent from source vessel; material, shape and physical size retained with natural resting pose. Brown textured counter, black appliance cropped top; white tray and decorated plate preserve original opening positions, avoiding incidental tray bump.",
+      "target_shape_material_scale": "Same golden brown croissant with layered ridges rests supported in/on gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left; absent from source vessel; material, shape and physical size retained with natural resting pose.",
+      "handle_panel_mounts": "Original white rectangular tray with molded rim notches and gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left preserve rims, pattern, material and relative dimensions; no new furniture or hardware.",
+      "stationary_objects": "Brown textured counter, black appliance cropped top; white tray and decorated plate preserve original opening positions, avoiding incidental tray bump.",
+      "hand_roles": "Exactly LEFT and RIGHT human hands at source-side wrists, coherent thumbs and four fingers, same tan skin and charcoal sleeves; both empty in endpoints, RIGHT is designated transport hand.",
+      "comparison": {
+        "path": "${PROJECT_ROOT}/runs/batch_000050/tray_plate_ep000050/last_comparison.jpg",
+        "sha256": "6bb4c98cb3be875adc1c5a552c5418c4125fe8a926f271acc85506b224c1dd62",
+        "source_frame": 197,
+        "source_video_sha256": "28a67f99861819d3ace55e2a12e979ff88b6838962d7d77408c09af8a288deb8",
+        "image_sha256": "a259630919ad5725e3ddc00561bcf8c9a15216cb1d01e32990ba029a785e2261",
+        "source_dimensions": [
+          256,
+          170
+        ],
+        "condition_dimensions": [
+          1536,
+          1024
+        ],
+        "quality_decision": null
+      }
+    }
+  },
+  "first": {
+    "path": "${PROJECT_ROOT}/runs/batch_000050/tray_plate_ep000050/first_v2.png",
+    "sha256": "8c2ec438d467e74add4e322acf068639951e5b1208b631df1091752ecdf97328",
+    "decision": "pending",
+    "observation": "First/last image pair retains source opening projection, crop, vessel positions and scale. Late incidental source head turn omitted; no wider field or newly exposed room. Original white rectangular tray with molded rim notches and gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left preserve rims, pattern, material and relative dimensions; no new furniture or hardware. One golden brown croissant with layered ridges remains on white rectangular tray with molded rim notches; receiving vessel empty. Brown textured counter, black appliance cropped top; white tray and decorated plate preserve original opening positions, avoiding incidental tray bump. Exactly LEFT and RIGHT human hands at source-side wrists, coherent thumbs and four fingers, same tan skin and charcoal sleeves; both empty in endpoints, RIGHT is designated transport hand."
+  },
+  "last": {
+    "path": "${PROJECT_ROOT}/runs/batch_000050/tray_plate_ep000050/last_v1.png",
+    "sha256": "a259630919ad5725e3ddc00561bcf8c9a15216cb1d01e32990ba029a785e2261",
+    "decision": "pending",
+    "observation": "First/last image pair retains source opening projection, crop, vessel positions and scale. Late incidental source head turn omitted; no wider field or newly exposed room. Original white rectangular tray with molded rim notches and gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left preserve rims, pattern, material and relative dimensions; no new furniture or hardware. Same golden brown croissant with layered ridges rests supported in/on gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left; absent from source vessel; material, shape and physical size retained with natural resting pose. Brown textured counter, black appliance cropped top; white tray and decorated plate preserve original opening positions, avoiding incidental tray bump. Exactly LEFT and RIGHT human hands at source-side wrists, coherent thumbs and four fingers, same tan skin and charcoal sleeves; both empty in endpoints, RIGHT is designated transport hand."
+  },
+  "pair_review": {
+    "decision": "pending",
+    "observation": "Actually viewed source opening/end comparisons and human endpoint pair. Only target relocation changes task state; hands are empty. RIGHT grips72–90, lifts107–125, lowers143–161, releases179; croissant supported197. LEFT idle."
+  },
+  "canvas_review": {
+    "decision": "pending",
+    "first_sha256": "8c2ec438d467e74add4e322acf068639951e5b1208b631df1091752ecdf97328",
+    "last_sha256": "a259630919ad5725e3ddc00561bcf8c9a15216cb1d01e32990ba029a785e2261",
+    "camera": "First/last image pair retains source opening projection, crop, vessel positions and scale. Late incidental source head turn omitted; no wider field or newly exposed room.",
+    "stationary_props": "Brown textured counter, black appliance cropped top; white tray and decorated plate preserve original opening positions, avoiding incidental tray bump.",
+    "target_transition": "Same golden brown croissant with layered ridges rests supported in/on gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left; absent from source vessel; material, shape and physical size retained with natural resting pose.",
+    "hardware_transition": "Original white rectangular tray with molded rim notches and gold-bordered oval plate with red Greek-key ring and pale green patterned center above-left preserve rims, pattern, material and relative dimensions; no new furniture or hardware."
+  },
+  "example_only": true
+}

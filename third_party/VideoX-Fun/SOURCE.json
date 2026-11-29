@@ -1,0 +1,171 @@
+{
+  "origin": "https://github.com/aigc-apps/VideoX-Fun",
+  "upstream_commit": null,
+  "note": "Exact local H3 source snapshot, including local FSDP/CPU-offload, resume and import-surface changes. Original extraction has no Git metadata; no upstream commit is asserted.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "videox_fun/__init__.py",
+      "sha256": "9a76d850f8a76cc49df4051d44ef571b3bc4cf0b44f63ec1e5c1a347ca6b3db3"
+    },
+    {
+      "path": "videox_fun/dist/__init__.py",
+      "sha256": "68794aa259263917448e0581aa116f06603d6d2da2b96df92cd5fff2be402f09"
+    },
+    {
+      "path": "videox_fun/dist/cogvideox_xfuser.py",
+      "sha256": "5ffaf3dccef161f7118e2ffe8b9ecdcdafac2dbe1d4daee2d7f51ba475e2aa27"
+    },
+    {
+      "path": "videox_fun/dist/ernie_image_xfuser.py",
+      "sha256": "a8c0898cf5184bd5d2b9e2b260b974ee4ffba9a8f422e376fc48f875c4ea4780"
+    },
+    {
+      "path": "videox_fun/dist/flashhead_xfuser.py",
+      "sha256": "696f4ca00ab04abce7617814a9ee0fb8961134cb7a540b3f4c91713912c3e8e2"
+    },
+    {
+      "path": "videox_fun/dist/flux2_xfuser.py",
+      "sha256": "dfe8e957e80a9ae11487c732b06b9467e804b3f45fea7754140bd21ebd88b917"
+    },
+    {
+      "path": "videox_fun/dist/flux_xfuser.py",
+      "sha256": "952341c339612640ad8e8873fbf334a9f21ce122bae0ceaf2c16d045527e2e8b"
+    },
+    {
+      "path": "videox_fun/dist/fsdp.py",
+      "sha256": "429ec5a56bdf1e2ed431e08642d0a0f54a172fe223065ecccbbff5d46a57705c"
+    },
+    {
+      "path": "videox_fun/dist/fuser.py",
+      "sha256": "117bf39b8266b191768a5295524ee1dc52c63dead01800cb7bebb69b7a092e87"
+    },
+    {
+      "path": "videox_fun/dist/hunyuanvideo_xfuser.py",
+      "sha256": "7bf029dbb0a1461a37a14a3428ca56b6bcc6cced7ac4de9996555b4622d970b9"
+    },
+    {
+      "path": "videox_fun/dist/infinitalk_xfuser.py",
+      "sha256": "e7da0a91b407adab9b4ffcea3c16784f191f5551768d615f9260b24877a76080"
+    },
+    {
+      "path": "videox_fun/dist/lens_xfuser.py",
+      "sha256": "d4313b6e3a6a98518b533f2336a2f8463dc2cadd1e355c3c9ea844fb02708920"
+    },
+    {
+      "path": "videox_fun/dist/lingbot_video_xfuser.py",
+      "sha256": "b5ea32bc43d0eab129e514e960a2f48fac5937862bac3bbe8b5c1fd1443d47b0"
+    },
+    {
+      "path": "videox_fun/dist/longcatvideo_xfuser.py",
+      "sha256": "5a82efc12cf369e943d36d8aae6120b80e9b27b0f72dae947b400671b2672114"
+    },
+    {
+      "path": "videox_fun/dist/ltx2_xfuser.py",
+      "sha256": "f1605e2119130f28673298e4068aaf5c93baa28efd13a2ec9813e0cd4b0c8c4a"
+    },
+    {
+      "path": "videox_fun/dist/minimax_h3_xfuser.py",
+      "sha256": "61403a736243e2bfa347ddca89b78058e1909c896459479e738e4a58754251ce"
+    },
+    {
+      "path": "videox_fun/dist/qwen_xfuser.py",
+      "sha256": "b4468b419460dec04d4a8a57f66fcef4f9c1947bea29f1bdf1b250cab9651e14"
+    },
+    {
+      "path": "videox_fun/dist/qwenimage21_xfuser.py",
+      "sha256": "34ad7119da2a680d302500360910c06e788f54e0ab025c2a3a96655fe088556e"
+    },
+    {
+      "path": "videox_fun/dist/wan_xfuser.py",
+      "sha256": "eff7d36eb69e59d36a4b60405fc03826e27daafa49317ec677dba6560d8f5b31"
+    },
+    {
+      "path": "videox_fun/dist/z_image_xfuser.py",
+      "sha256": "3f0554609cc0dcbe17fc2d5a93cbd910f27c3393b94eac95595392cf6acd3cf6"
+    },
+    {
+      "path": "videox_fun/models/__init__.py",
+      "sha256": "7b2cf73205c08387e8149a04dcefd9879179f7fc899efa8d8df38550d7621b9b"
+    },
+    {
+      "path": "videox_fun/models/attention_kernel.py",
+      "sha256": "e45b379208a1921cf9ee8c501a45f691b204cbd4712cbbd12c9516ce36e4e2aa"
+    },
+    {
+      "path": "videox_fun/models/attention_utils.py",
+      "sha256": "a66609f17b8401bff80e7b53f8f2bf137ede07a6edddcfdc6b9d16812bdde43e"
+    },
+    {
+      "path": "videox_fun/models/lens_transformer2d.py",
+      "sha256": "f4e5c8e244fbb0149a16850740422684aa1403eca0aa8e5d877caae431e8f127"
+    },
+    {
+      "path": "videox_fun/models/lingbot_video_transformer3d.py",
+      "sha256": "ed5b7677fe60dcae81c9b5287c68b67a7e8fc08fa120cee7dbfb46e9556d3bf6"
+    },
+    {
+      "path": "videox_fun/models/minimax_h3_conversion.py",
+      "sha256": "6aca3479f760ff0ad14d17127bdf961c8f190816b092e4ac816bede242c698a6"
+    },
+    {
+      "path": "videox_fun/models/minimax_h3_transformer3d.py",
+      "sha256": "80a5075141a4f155c29df3c21e6cdedac31c531d71c20537a64e4d4b8eec6c51"
+    },
+    {
+      "path": "videox_fun/models/minimax_h3_vae.py",
+      "sha256": "129fdcc572314ed20fec7bcb78bff0cf4741730450510ec07cf0a68b515353a6"
+    },
+    {
+      "path": "videox_fun/models/minimax_h3_vae_audio.py",
+      "sha256": "cba9d8256b898313912fdb520d6be3fb2b3cd1f81ef542a7df8f72158a40dfd9"
+    },
+    {
+      "path": "videox_fun/models/qwenimage21_transformer2d.py",
+      "sha256": "7947ce82472804ae8b5643843d39dee3ccf0852768af895a3fd37a5fb700744a"
+    },
+    {
+      "path": "videox_fun/pipeline/__init__.py",
+      "sha256": "bb42e888599f8331f24410c0cdd6898787a54d50d724e8900277688aed16c242"
+    },
+    {
+      "path": "videox_fun/pipeline/pipeline_minimax_h3.py",
+      "sha256": "daa6713f1378c8f17cdf6f3581a36dace9a9b603efc75a3a6829f6bdccbe7c74"
+    },
+    {
+      "path": "videox_fun/utils/__init__.py",
+      "sha256": "cc4a48a0110093ad79d6d9bdcf53b7d8cd9abaecfdd973fd77342f52cce11f53"
+    },
+    {
+      "path": "videox_fun/utils/fm_solvers_minimax_h3.py",
+      "sha256": "6620512d168eef21c862f7ba1380b1084f64864eff8c8f05edbf63b727bc5977"
+    },
+    {
+      "path": "videox_fun/utils/fp4_optimization.py",
+      "sha256": "db56303dc41023638e9ef2bc6d9e5ad3022e7a279a857d3896557ebecb89c6ec"
+    },
+    {
+      "path": "videox_fun/utils/fp8_optimization.py",
+      "sha256": "035147693b886483cd7587a2c75904cedb4e445be866eb428c6f11ed7b95850d"
+    },
+    {
+      "path": "videox_fun/utils/gpu_memory_mode.py",
+      "sha256": "411fb691ccf3d5c79e14456433d4ce2f7f54b82ad1fd7ad576b7d1b43926b3bb"
+    },
+    {
+      "path": "videox_fun/utils/group_offload.py",
+      "sha256": "2deb45333fcbcbf9a05dc1479d3515ed3feb36062c4b7cdf058950d9034a284d"
+    },
+    {
+      "path": "videox_fun/utils/perf_metrics.py",
+      "sha256": "9a807657bbacd76a2dd87633feb36b4c3645c8977ee992b164c8c0d698c48763"
+    },
+    {
+      "path": "videox_fun/utils/utils.py",
+      "sha256": "c715e6a856b57e629ccfee6b4073e117aa67f04e3dada300913470e2f7811db1"
+    }
+  ]
+}

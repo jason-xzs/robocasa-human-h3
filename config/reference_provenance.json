@@ -1,0 +1,21 @@
+{
+  "source": "Robbyant-Research/HumanGen/human_data/part-00000.tar.zst",
+  "method": "HTTP first32MiB partial archive, extracted 3 complete entries; no whole archive hash",
+  "files": [
+    {
+      "archive_member": "human_data/agibot/run_20260321_201544_n25/samples/000_agibot_Place_the_grasped_steel_wool_into_green/generated_video_wan2.6-i2v.mp4",
+      "path": "references/zero_wam/original/1_generated_video_wan2.6-i2v.mp4",
+      "sha256": "148fd02042ecc3fbb4d0eef85e4ea16156f22221c64e937056c7fce7fbb86199"
+    },
+    {
+      "archive_member": "human_data/agibot/run_20260321_201544_n25/samples/001_agibot_Pick_up_children_s_moisturizing_oil_from/generated_video_wan2.6-i2v.mp4",
+      "path": "references/zero_wam/original/2_generated_video_wan2.6-i2v.mp4",
+      "sha256": "fc05dde2122772d6bbeb5002eb3d3383c58f43b5c06834060fe98876709dded7"
+    },
+    {
+      "archive_member": "human_data/agibot/run_20260321_201544_n25/samples/002_agibot_Place_the_held_carambola_into_the_shoppi/generated_video_wan2.6-i2v.mp4",
+      "path": "references/zero_wam/original/3_generated_video_wan2.6-i2v.mp4",
+      "sha256": "46e0a516df6f64bc86925eab30d9689729fb4b078316bc5586d4a3120f564ffd"
+    }
+  ]
+}
